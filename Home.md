@@ -7,4 +7,4 @@ Welcome to the dom Wiki.
 **Document**
 
 * [[Document]]
-* [[DOMElenemt]]
+* [[DOMElement]]
