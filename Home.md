@@ -2,7 +2,9 @@
 
 Welcome to the dom Wiki.
 
-* [[Changelog]]
+**Changelog**
+
+* [[Changelog-v0.3.0]]
 
 **Document**
 
