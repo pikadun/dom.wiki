@@ -4,7 +4,7 @@ Welcome to the dom Wiki.
 
 **Changelog**
 
-* [[v0.3.0]]
+* [[Changelog]]
 
 **Document**
 
