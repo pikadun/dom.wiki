@@ -1,5 +1,13 @@
 # Changelog
 
+## v0.4.0 (2020-05-11)
+
+**New features**
+* Add `Document.head`, `Document.body`.
+
+**Breaking changes**
+* Remove `Document.html`.
+
 ## v0.3.0 (2020-05-08)
 
 **New features**
