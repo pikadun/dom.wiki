@@ -9,4 +9,4 @@ Welcome to the dom Wiki.
 **Document**
 
 * [[Document]]
-* [[DOMElement]]
+* [[Element]]
