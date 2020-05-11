@@ -7,6 +7,7 @@
 
 **Breaking changes**
 * Remove `Document.html`.
+* Rename `DOMElement` -> `Element`.
 
 ## v0.3.0 (2020-05-08)
 
