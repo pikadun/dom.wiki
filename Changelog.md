@@ -1,5 +1,14 @@
 # Changelog
 
+## v0.5.0 (2020-05-12)
+
+**New features**
+* Add `Document.textContent`
+* Add `Element.textContent`
+
+**Breaking changes**
+* Remove `Document.head`, `Document.body` again.
+
 ## v0.4.0 (2020-05-11)
 
 **New features**
