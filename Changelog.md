@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.6.0 (2020-05-18)
+
+**New features**
+* `textContent` will be parsed rightly by `toString()`.
+
 ## v0.5.0 (2020-05-12)
 
 **New features**
