@@ -5,6 +5,11 @@
 **New features**
 * `textContent` will be parsed rightly by `toString()`.
 
+## v0.6.0 (2020-05-18)
+
+**Breaking changes**
+* `Element` class is no longer exported instead of interface.
+
 ## v0.5.0 (2020-05-12)
 
 **New features**
